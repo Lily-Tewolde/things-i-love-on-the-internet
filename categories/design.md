@@ -16,3 +16,4 @@ Design inspo, color tools and design systems I like.
 - **[Adobe Color](https://color.adobe.com)** (Beginner): The color wheel. Build palettes with color theory rules and check your contrast.
 - **[TextMatchCut](https://textmatchcut.app)** (Beginner): Make those text match cut videos where one word stays put while newspaper clippings flip behind it. Free, with no watermark.
 - **[Excalidraw](https://excalidraw.com)** (Beginner): A free whiteboard with a hand-drawn look for quick diagrams, wireframes and flowcharts. You can draw with other people live, and it's open source.
+- **[ArtCraft](https://getartcraft.com)** (Beginner): Seventeen free, open source creative apps, plus ArtCraft Studio for making AI images and video.
