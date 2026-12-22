@@ -11,3 +11,5 @@ Tools to see what's findable about you online, and to test how secure things are
 - **[PentestGPT](https://github.com/GreyDGL/PentestGPT)** (Advanced): The original open source research project that uses AI to automate penetration testing. You install and run it yourself.
 - **[HackerAI](https://hackerai.co)** (Advanced): A hosted AI agent for penetration testing that used to live at pentestgpt.ai. You sign in and chat with it.
 - **[Have I Been Pwned](https://haveibeenpwned.com)**: Type in your email or phone number and see if it's shown up in a data breach. Free, and run by security researcher Troy Hunt.
+- **[Spokeo](https://www.spokeo.com)**: A people search site that pulls together public records. Look yourself up to see what's out there about you.
+  - ⚠️ Good to know: searching is free, but full reports need a membership. You can remove yourself at spokeo.com/optout.
