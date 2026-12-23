@@ -10,3 +10,4 @@ Tools for building and running websites, a lot of them made to work with coding 
 - **[vgpu](https://vgpu.sh)** (Advanced): A WebGPU library from Vercel Labs for shaders and 3D, built so agents can use it too. It runs in the browser, Node and serverless.
 - **[regex101](https://regex101.com)** (Intermediate): Write and test regular expressions, the patterns for finding text, and it explains each part as you type.
 - **[DevDocs](https://devdocs.io)** (Intermediate): Docs for hundreds of programming languages and frameworks in one place, with fast search, and it works offline too.
+- **[Down for Everyone or Just Me](https://downforeveryoneorjustme.com)**: Check if a website is down for everyone or just you.
