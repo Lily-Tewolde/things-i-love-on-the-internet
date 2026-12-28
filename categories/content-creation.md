@@ -13,3 +13,5 @@ Tools for making videos and content.
   - ⚠️ Good to know: Only download things you have the right to use.
 - **[capcut-cli](https://github.com/renezander030/capcut-cli)** (Advanced): Lets you or an AI agent build real CapCut projects from the terminal, with captions and cuts, and every track stays editable when you open it in CapCut.
   - ⚠️ Good to know: Its cloud caption option uploads your audio to ByteDance. Leave it off to keep everything on your computer.
+- **[Earshot](https://github.com/Leonxlnx/earshot)** (Advanced): Lets AI coding agents hear. They can describe a sound, find it in a clip and place sound effects on the right frame, all offline on your computer.
+  - ⚠️ Good to know: Downloads about 1.4 GB of audio models the first time you use it.
