@@ -15,3 +15,4 @@ Tools for making videos and content.
   - ⚠️ Good to know: Its cloud caption option uploads your audio to ByteDance. Leave it off to keep everything on your computer.
 - **[Earshot](https://github.com/Leonxlnx/earshot)** (Advanced): Lets AI coding agents hear. They can describe a sound, find it in a clip and place sound effects on the right frame, all offline on your computer.
   - ⚠️ Good to know: Downloads about 1.4 GB of audio models the first time you use it.
+- **[HyperFrames](https://github.com/heygen-com/hyperframes)** (Advanced): HeyGen's open source video tool. Describe a video or bring your footage and it builds an editable project, and it works with Claude Code.
