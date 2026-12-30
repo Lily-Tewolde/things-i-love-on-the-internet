@@ -16,3 +16,4 @@ Tools for making videos and content.
 - **[Earshot](https://github.com/Leonxlnx/earshot)** (Advanced): Lets AI coding agents hear. They can describe a sound, find it in a clip and place sound effects on the right frame, all offline on your computer.
   - ⚠️ Good to know: Downloads about 1.4 GB of audio models the first time you use it.
 - **[HyperFrames](https://github.com/heygen-com/hyperframes)** (Advanced): HeyGen's open source video tool. Describe a video or bring your footage and it builds an editable project, and it works with Claude Code.
+- **[whisper.cpp](https://github.com/ggml-org/whisper.cpp)** (Advanced): Transcribe audio on your own computer with a start and end time for every word, so nothing gets uploaded.
