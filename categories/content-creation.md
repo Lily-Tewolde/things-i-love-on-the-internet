@@ -17,3 +17,4 @@ Tools for making videos and content.
   - ⚠️ Good to know: Downloads about 1.4 GB of audio models the first time you use it.
 - **[HyperFrames](https://github.com/heygen-com/hyperframes)** (Advanced): HeyGen's open source video tool. Describe a video or bring your footage and it builds an editable project, and it works with Claude Code.
 - **[whisper.cpp](https://github.com/ggml-org/whisper.cpp)** (Advanced): Transcribe audio on your own computer with a start and end time for every word, so nothing gets uploaded.
+- **[FFmpeg](https://ffmpeg.org)** (Advanced): The free tool behind almost every video app. Cut, convert and pull the audio out of a video from the terminal.
