@@ -18,3 +18,5 @@ Tools for making videos and content.
 - **[HyperFrames](https://github.com/heygen-com/hyperframes)** (Advanced): HeyGen's open source video tool. Describe a video or bring your footage and it builds an editable project, and it works with Claude Code.
 - **[whisper.cpp](https://github.com/ggml-org/whisper.cpp)** (Advanced): Transcribe audio on your own computer with a start and end time for every word, so nothing gets uploaded.
 - **[FFmpeg](https://ffmpeg.org)** (Advanced): The free tool behind almost every video app. Cut, convert and pull the audio out of a video from the terminal.
+- **[Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar)** (Advanced): 99 film styles for Claude Code, each with a demo film. Pick a style, describe your film, and the agent makes it in code.
+  - ⚠️ Good to know: A film takes about 30 to 60 minutes and a lot of tokens. Films you make are yours to use, even commercially.
