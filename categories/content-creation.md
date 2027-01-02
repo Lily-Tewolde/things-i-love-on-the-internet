@@ -20,3 +20,5 @@ Tools for making videos and content.
 - **[FFmpeg](https://ffmpeg.org)** (Advanced): The free tool behind almost every video app. Cut, convert and pull the audio out of a video from the terminal.
 - **[Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar)** (Advanced): 99 film styles for Claude Code, each with a demo film. Pick a style, describe your film, and the agent makes it in code.
   - ⚠️ Good to know: A film takes about 30 to 60 minutes and a lot of tokens. Films you make are yours to use, even commercially.
+- **[Claude Animation Base](https://github.com/JohnHeibel/ClaudeAnimationBase)** (Advanced): A starter kit for short hand-painted cartoon animations with Claude. Ask for a video and it draws and renders it for you.
+  - ⚠️ Good to know: Rendering is slow without a graphics card.
